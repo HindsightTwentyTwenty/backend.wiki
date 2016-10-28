@@ -1,5 +1,3 @@
-# API Doc
-
 ### Add Page
 When a page changes or a new tab is created make a post request to '/newpage/' with the following JSON:
 

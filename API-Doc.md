@@ -6,7 +6,12 @@ When a page changes or a new tab is created make a post request to '/newpage/' w
 ### Close Tab
 When a tab is closed, make a post request to '/closetab/' with the following JSON:
 
-    {"tab":[integer tab id], "url":"[full url]"}
+    {"tab":[integer tab id]}
+
+### Active Changed
+When active tab changes, make a post request to '/active/' with the following JSON:
+
+    {"tab":[integer tab id]}
 
 ### Add Category To Page
 When you want to add a category to a page make a post request to '/addcategorypage/' with the following JSON:

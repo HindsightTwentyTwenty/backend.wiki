@@ -3,6 +3,11 @@ When a page changes or a new tab is created make a post request to '/newpage/' w
 
     {"tab":[integer tab id], "title":"[page title]", "domain":"[domain title]", "url":"[full url]"}
 
+### Close Tab
+When a tab is closed, make a post request to '/closetab/' with the following JSON:
+
+    {"tab":[integer tab id], "url":"[full url]"}
+
 ### Add Category To Page
 When you want to add a category to a page make a post request to '/addcategorypage/' with the following JSON:
 

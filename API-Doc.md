@@ -13,10 +13,10 @@ When active tab changes, make a post request to '/active/' with the following JS
 
     {"tab":[integer tab id]}
 
-### Get Tabs by Day
-When you want to get all tabs/domains for a given day, make a post request to '/tabinfo/' with the following JSON:
+### Get Tabs by Time Range
+When you want to get all tabs/domains for a given time range, make a post request to '/tabinfo/' with the following JSON:
 
-    {"month": 10, "day":30, "year":2016}
+    {"start": "2016-11-5T12:50:40.466Z", "end": "2016-11-5T16:50:40.466Z"}
 
 ### Add Category To Page
 When you want to add a category to a page make a post request to '/addcategorypage/' with the following JSON:

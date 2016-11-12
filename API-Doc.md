@@ -1,7 +1,7 @@
 ### Add Page
 When a page changes or a new tab is created make a post request to '/newpage/' with the following JSON:
 
-    {"tab":[integer tab id], "title":"[page title]", "domain":"[domain title]", "url":"[full url]"}
+    {"tab":[integer tab id], "title":"[page title]", "domain":"[domain title]", "url":"[full url]", "favIconUrl": [favicon url], "previousTabId": [integer tab id], "active": [true/false]}
 
 ### Close Tab
 When a tab is closed, make a post request to '/closetab/' with the following JSON:
@@ -11,12 +11,15 @@ When a tab is closed, make a post request to '/closetab/' with the following JSO
 ### Active Changed
 When active tab changes, make a post request to '/active/' with the following JSON:
 
-    {"tab":[integer tab id]}
+    {"tab":[integer tab id], "closed": [true/false]}
 
 ### Get Tabs by Time Range
 When you want to get all tabs/domains for a given time range, make a post request to '/tabinfo/' with the following JSON:
 
     {"start": "2016-11-5T12:50:40.466Z", "end": "2016-11-5T16:50:40.466Z"}
+
+### Get all Categories and their Pages
+When you want to get all categories and pages, make a GET request to '/getcategories/'
 
 ### Add Category To Page
 When you want to add a category to a page make a post request to '/addcategorypage/' with the following JSON:

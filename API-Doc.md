@@ -18,6 +18,11 @@ When you want to get all tabs/domains for a given time range, make a post reques
 
     {"start": "2016-11-5T12:50:40.466Z", "end": "2016-11-5T16:50:40.466Z"}
 
+### Get Domain Info
+When you want to get a specific domain's information (ie when clicking on a domain in lookback view), make a post request to '/domaininfo/' with the following JSON:
+
+    {"pk": [domain's primary key, under 'pk']}
+
 ### Get all Categories and their Pages
 When you want to get all categories and pages, make a GET request to '/getcategories/'
 

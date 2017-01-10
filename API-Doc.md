@@ -50,3 +50,8 @@ When you want to add a category, make a post request to '/addcategory/' with the
 When you want to delete a category, make a post request to '/deletecategory/' with the following JSON:
 
     {"category":"[category title]"}
+
+### Forgot Password
+When you want to send to the forgot password endpoint, make a post request to '/forgot/' with the following JSON:
+
+    {"email":"test@test.com"}

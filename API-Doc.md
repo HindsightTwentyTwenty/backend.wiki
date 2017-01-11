@@ -51,6 +51,11 @@ When you want to delete a category, make a post request to '/deletecategory/' wi
 
     {"category":"[category title]"}
 
+### Edit Category
+When you want to edit a category, make a post request to '/editcategory/' with the following JSON:
+
+    {"old":"[original category title]", "updated": "[new category title]"}
+
 ### Forgot Password
 When you want to send to the forgot password endpoint, make a post request to '/forgot/' with the following JSON:
 

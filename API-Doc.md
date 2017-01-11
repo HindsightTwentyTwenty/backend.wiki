@@ -12,6 +12,11 @@ To change password, make a post request to '/change/' with the following JSON:
 
     {"email": "zat.17@dartmouth.edu","current_pw": "hindsite", "new_pw": "twentytwenty"}
 
+### Forgot Password
+When you want to send to the forgot password endpoint, make a post request to '/forgot/' with the following JSON:
+
+    {"email":"test@test.com"}
+
 ### Add Page
 When a page changes or a new tab is created make a post request to '/newpage/' with the following JSON:
 
@@ -69,8 +74,3 @@ When you want to delete a category, make a post request to '/deletecategory/' wi
 When you want to edit a category, make a post request to '/editcategory/' with the following JSON:
 
     {"old":"[original category title]", "updated": "[new category title]"}
-
-### Forgot Password
-When you want to send to the forgot password endpoint, make a post request to '/forgot/' with the following JSON:
-
-    {"email":"test@test.com"}

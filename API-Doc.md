@@ -7,6 +7,11 @@ The response if successful will be a 200 with the following JSON:
 
     {"token": "55537b678958d82cb20c451d39cb31bc599495f5"}
 
+### Change password
+To change password, make a post request to '/change/' with the following JSON:
+
+    {"email": "zat.17@dartmouth.edu","current_pw": "hindsite", "new_pw": "twentytwenty"}
+
 ### Add Page
 When a page changes or a new tab is created make a post request to '/newpage/' with the following JSON:
 

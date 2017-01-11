@@ -1,8 +1,10 @@
 ### Create Account
 When creating a new account, make a post request to '/users/' with the following JSON:
+
     {"email": "zat.17@dartmouth.edu","password": "hindsite","first_name": "Zach","last_name": "Tannenbaum","confirm_password": "hindsite"}
 
 The response if successful will be a 200 with the following JSON:
+
     {"token": "55537b678958d82cb20c451d39cb31bc599495f5"}
 
 ### Add Page

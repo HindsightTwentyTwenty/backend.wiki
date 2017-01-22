@@ -17,6 +17,11 @@ When you want to send to the forgot password endpoint, make a post request to '/
 
     {"email":"test@test.com"}
 
+### Basic Search
+When doing a basic search, make a post request to '/search/' with the following JSON:
+
+    {"query":[string of search terms]}
+
 ### Add Page
 When a page changes or a new tab is created make a post request to '/newpage/' with the following JSON:
 

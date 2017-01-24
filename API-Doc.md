@@ -79,3 +79,21 @@ When you want to delete a category, make a post request to '/deletecategory/' wi
 When you want to edit a category, make a post request to '/editcategory/' with the following JSON:
 
     {"old":"[original category title]", "updated": "[new category title]"}
+
+### Add Blacklist
+When you want to add a blacklist, make a post request to '/addblacklist/' with the following JSON:
+
+    {"blacklist":"[domain]"}
+
+### Delete Blacklist
+When you want to delete a blacklist, make a post request to '/deleteblacklist/' with the following JSON:
+
+    {"pk": [blacklist pk]}
+
+### Edit blacklist
+When you want to edit a blacklist, make a post request to '/editblacklist/' with the following JSON:
+
+    {"pk":[blacklist pk], "blacklist": "[updated domain]"}
+
+### Get all blacklists
+When you want to get all of the blacklisted pages, make a get request to '/blacklists/' 

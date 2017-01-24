@@ -83,7 +83,7 @@ When you want to edit a category, make a post request to '/editcategory/' with t
 ### Add Blacklist
 When you want to add a blacklist, make a post request to '/addblacklist/' with the following JSON:
 
-    {"blacklist":"[domain, must start `http://` or `https://`]"}
+    {"blacklist":"[domain, must start 'http://' or 'https://']"}
 
 ### Delete Blacklist
 When you want to delete a blacklist, make a post request to '/deleteblacklist/' with the following JSON:
@@ -93,7 +93,7 @@ When you want to delete a blacklist, make a post request to '/deleteblacklist/' 
 ### Edit blacklist
 When you want to edit a blacklist, make a post request to '/editblacklist/' with the following JSON:
 
-    {"pk":[blacklist pk], "blacklist": "[updated domain, must start `http://` or `https://`]"}
+    {"pk":[blacklist pk], "blacklist": "[updated domain, must start 'http://' or 'https://']"}
 
 ### Get all blacklists
 When you want to get all of the blacklisted pages, make a get request to '/blacklists/' 

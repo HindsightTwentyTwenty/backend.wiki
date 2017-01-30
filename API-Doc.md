@@ -17,10 +17,12 @@ When you want to send to the forgot password endpoint, make a post request to '/
 
     {"email":"test@test.com"}
 
-### Basic Search
+### Search
 When doing a basic search, make a post request to '/search/' with the following JSON:
 
-    {"query":[string of search terms]}
+    {"query":[string of search terms], "start_time":[see note below on times], "end_time":[see note below on times], "category": [category title], "order":[choices are "relevance" or "date" currently]}
+
+For the times, if "Anytime" is selected send start_time as "now-24M" and end_time as "now"; if "past hour" send "now-1h" and "now"; if "past 24hours" send "now-24h" and "now"; if "past week" send "now-7d" and "now"; if "past month" send "now-1M" and "now"; if "past year" send "now-12M" and "now"; if "custom range" send "2017-01-30T04:30:00" and "2017-01-30T04:45:00"
 
 ### Add Page
 When a page changes or a new tab is created make a post request to '/newpage/' with the following JSON:

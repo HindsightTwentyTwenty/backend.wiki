@@ -99,3 +99,24 @@ When you want to edit a blacklist, make a post request to '/editblacklist/' with
 
 ### Get all blacklists
 When you want to get all of the blacklisted pages, make a get request to '/blacklists/' 
+
+### Add Session
+When you want to add a Session, make a post request to '/addsession/' with the following JSON:
+
+    {"title":"[name of session]", "start": "2017-02-06T00:35:11.576325Z", "end": [optional, same format as start]}
+
+### Delete Session
+When you want to delete a Session, make a post request to '/deletesession/' with the following JSON:
+
+    {"pk": [session pk]}
+
+### Edit Session
+When you want to edit a session, make a post request to '/editsession/' with the following JSON:
+
+    {"pk":[session pk], "title": "[updated title]"}
+
+### Get all sessions
+When you want to get all of the sessions, make a get request to '/sessions/'
+
+### End Current Session
+If you want to end the current session, make a get request to '/endsession/' 

@@ -17,6 +17,14 @@ When you want to send to the forgot password endpoint, make a post request to '/
 
     {"email":"test@test.com"}
 
+### Get User Info
+When you want to get user info, make a get request to '/userinfo/'.
+
+### Tracking On/Off
+When you want to turn tracking on or off, make a post request to '/tracking/' with the following JSON (true=on/false=off):
+
+    {"tracking":[true/false]}
+
 ### Search
 When doing a basic search, make a post request to '/search/' with the following JSON:
 

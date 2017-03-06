@@ -47,6 +47,11 @@ When active tab changes, make a post request to '/active/' with the following JS
 
     {"tab":[integer tab id], "closed": [true/false]}
 
+### Get Info for Popup
+When you want the popup info, make a post request to '/popupinfo/' with the following JSON:
+
+    {"url": [full url]}
+
 ### Get Tabs by Time Range
 When you want to get all tabs/domains for a given time range, make a post request to '/tabinfo/' with the following JSON:
 
@@ -63,7 +68,7 @@ When you want to get all categories and pages, make a GET request to '/getcatego
 ### Add Category To Page
 When you want to add a category to a page make a post request to '/addcategorypage/' with the following JSON:
 
-    {"url":"[full url]", "category":"[category title]", "color": [optional, should be of format "#01AB55"]}
+    {"url":"[full url]", "title": "[if from popup, always send page title too]", "category":"[category title]", "color": [optional, should be of format "#01AB55"]}
 
 ### Delete Category From Page
 When you want to delete a category from a page, make a post request to '/deletecategorypage/' with the following JSON:
@@ -73,7 +78,7 @@ When you want to delete a category from a page, make a post request to '/deletec
 ### Change Star/Unstar
 When you want to update the star attribute on a page, make a post request to '/updatestar/' with the following JSON:
 
-    {"url":"[full url]", "star":[true/false]}
+    {"url":"[full url]", "title": "[if on popup always send the title too]", "star":[true/false]}
 
 ### Add Category
 When you want to add a category, make a post request to '/addcategory/' with the following JSON:

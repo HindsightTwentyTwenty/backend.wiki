@@ -73,7 +73,7 @@ When you want to add a category to a page make a post request to '/addcategorypa
 ### Delete Category From Page
 When you want to delete a category from a page, make a post request to '/deletecategorypage/' with the following JSON:
 
-    {"url":"[full url]", "category":"[category title]"}
+    {"url":"[full url]", "pk":[pk]}
 
 ### Change Star/Unstar
 When you want to update the star attribute on a page, make a post request to '/updatestar/' with the following JSON:
@@ -88,12 +88,12 @@ When you want to add a category, make a post request to '/addcategory/' with the
 ### Delete Category
 When you want to delete a category, make a post request to '/deletecategory/' with the following JSON:
 
-    {"category":"[category title]"}
+    {"pk": [pk]}
 
 ### Edit Category
 When you want to edit a category, make a post request to '/editcategory/' with the following JSON:
 
-    {"old":"[original category title]", "updated": "[new category title]", "color": [optional, should be of format "#01AB55"]}
+    {"pk": [pk], "updated": "[new category title]", "color": [optional, should be of format "#01AB55"]}
 
 ### Add Blacklist
 When you want to add a blacklist, make a post request to '/addblacklist/' with the following JSON:
